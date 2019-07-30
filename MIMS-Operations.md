@@ -1,4 +1,7 @@
-### MIMS Setup
-## File Structure & Organization
+## MIMS Setup
+### File Structure & Organization
 
-### MIMS 
+### MIMS Confiuration
+
+### MIMS Commands
+
