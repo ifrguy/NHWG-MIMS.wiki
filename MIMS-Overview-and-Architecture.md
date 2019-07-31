@@ -6,10 +6,15 @@ MIMS, as seen in the "MIMS Workflow" diagram, consists of a single central datab
 
 Once data has been imported it can be queried and used by other jobs.  MIMS is the primary tool for managing user accounts, it can create, suspend or remove user accounts depending on member status.  Other ancillary task such as group management are also possible.
 
+In operation MIMS emits a series of GAM commands which are then run later as a batch job.  GAM provides the glue to the Google G-Suite API. Using GAM provides an additional advantage for G-Suite administrators in that you can run GAM commands directly from the command line to perform one-off tasks.
+
 ### Requirements
 * Linux - a single CPU cloud instance with 25Gb disk storage is adequate
 * [MongoDB](https://www.mongodb.com/download-center/community) version 3.4>
 * Python 3 + pymongo, requests modules _(usually comes installed on most distro's)_
 * [GAMADV-XDT](https://github.com/taers232c/GAMADV-XTD) This provides the Google API interface.
 * [Date-fns](https://date-fns.org/docs/Getting-Started) - javascript date calculation library
+
+**NOTE**
+The general requirements for a Window environment are the same with the exception of Linux.
 
