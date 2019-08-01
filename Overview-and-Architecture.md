@@ -14,6 +14,7 @@ In operation MIMS emits a series of GAM commands which are then run later as a b
 * Python 3 + pymongo, requests modules _(usually comes installed on most distro's)_
 * [GAMADV-XDT](https://github.com/taers232c/GAMADV-XTD) This provides the Google API interface.
 * [Date-fns](https://date-fns.org/docs/Getting-Started) - javascript date calculation library
+* Google G-Suite Admin - you will need to be a G-Suite admin on Google to deploy GAM and MIMS.
 
 **NOTE**
 The general requirements for a Window environment are the same with the exception of Linux.
