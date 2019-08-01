@@ -4,6 +4,7 @@ MIMS is organized around a very simple hierarchy that isolates various tasks for
 **Directory Function/Content**
 * **MIMS** - mims.py, import tools, job executive
 * **job** - The MIMS job queue, this is where mims and other applications should save there GAM job files.
+* **log** - mims.py saves log files for each MIMS job here for checking.
 * **completed** - jobexec move jobs files here after each run.
 * **lib** - javascript libraries used by applications
 * **Groups** - Group management scripts
