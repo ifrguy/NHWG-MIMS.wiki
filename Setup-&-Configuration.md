@@ -9,7 +9,7 @@ MIMS is organized around a very simple hierarchy that isolates various tasks for
 * **lib** - javascript libraries used by applications
 * **Groups** - Group management scripts
 * **Reports** - Various and sundry report scripts, mailing lists, etc.
-* **Queries** - A place to save MongoDB javascript queries for reuse.
+* **Queries** - A place to save useful MongoDB javascript queries for reuse.
 * **Templates** - Email templates for new members and other automated emails
 
 ### Installation
