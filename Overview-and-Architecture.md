@@ -17,6 +17,11 @@ In operation MIMS emits a series of GAM commands which are then run later as a b
 * [Date-fns](https://date-fns.org/docs/Getting-Started) - javascript date calculation library
 * Google G-Suite Admin - you will need to be a G-Suite admin on Google to deploy GAM and MIMS.
 
+#### Optional tools:
+* A MongoDB IDE is a very useful tool for quick queries and quick turnaround jobs.
+  - My preferred Mongo IDE is [Studio 3t](https://studio3t.com/)
+  - Compass is available with the MongoDB installer. Meh.
+
 **NOTE**
 The general requirements for a Windows environment are the same with the exception of Linux.
 
