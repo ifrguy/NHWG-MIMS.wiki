@@ -18,5 +18,5 @@ In operation MIMS emits a series of GAM commands which are then run later as a b
 * Google G-Suite Admin - you will need to be a G-Suite admin on Google to deploy GAM and MIMS.
 
 **NOTE**
-The general requirements for a Window environment are the same with the exception of Linux.
+The general requirements for a Windows environment are the same with the exception of Linux.
 
