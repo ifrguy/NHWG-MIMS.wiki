@@ -1,5 +1,6 @@
 ### Home
 [Home](https://github.com/ifrguy/NHWG-MIMS/wiki)
+[Installation](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation.md)
 
 ### Reference
 
