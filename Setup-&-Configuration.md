@@ -14,6 +14,6 @@ MIMS is organized around a very simple hierarchy that isolates various tasks for
 * **Queries** - A place to save useful MongoDB javascript queries for reuse.
 * **Templates** - Email templates for new members and other automated emails
 
-### Installation
+### Setup
 
 ### Configuration
