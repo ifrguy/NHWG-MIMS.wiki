@@ -22,7 +22,7 @@ cover installion on Linux.
 If you have done everything correctly you should have a database with
 a few basic collections covering all your members.
 
-## NOTES
+#### NOTES
 Installation and configuration of MongoDB is beyond the scope of this
 document.  It is highly advised that you always operate MongoDB with
 security enabled and setup appropriate users, roles, and privileges.
