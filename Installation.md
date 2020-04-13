@@ -1,4 +1,4 @@
-* [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#Installing MIMS)
+* [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-mims)
 
 ### Installing MIMS
 
