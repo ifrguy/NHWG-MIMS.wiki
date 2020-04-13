@@ -37,7 +37,13 @@ After all it's just reporting.
 #### Basic MongoDB users and privileges
 
 * dba - system level, all privileges over the entire Mongo instance
+  * read/write/update any database or collection
+  * add/remove databases or collections
+  * add/remove/modify users, roles over all database
 * dba - database level, only has privileges on the database
+  * read/write/update, database level only
+  * add/remove databases or collections
+  * add/remove/modify users, roles on the database only
 * importer - database level, read/write/update
   * restrict to collections in the database
 * groupmgr - database level, read only, member related collections only
