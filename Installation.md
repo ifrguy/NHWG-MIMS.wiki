@@ -17,12 +17,12 @@ cover installion on Linux.
 5. Seed the database with collections using the mongoseed.js script
 6. Configure each of the NHWG-MIMS component scripts
 7. Use the capwatch2.py script to download the CAPWATCH data.
-8. Process and load the CAPWATCH collections
+8. Process and load the CAPWATCH and Google collections
     * getTables
     * importTables -u
     * importGoogle -Du
     * importGroups *(optional only if you want to manage Google Groups)*
-9. Automate task by creating a crontab entry for each task
+9. Automate tasks by creating a crontab entry for each task
 
 If you have done everything correctly you should have a database with
 a few basic collections covering all your members.
