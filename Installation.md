@@ -11,6 +11,7 @@ cover installion on Linux.
 2. Copy the ZIP file to where you want it
 3. On the target system unpack the ZIP file
 4. Rename the directory tree to something meaningful
+   * Or you can simply move the *src* directory to where you want it
 5. Install MongoDB and configure
 6. Add users, roles and privileges to MongoDB
    * each task requires a user with appropriate privileges
