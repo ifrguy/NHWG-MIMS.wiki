@@ -22,6 +22,7 @@ cover installion on Linux.
     * importTables -u
     * importGoogle -Du
     * importGroups *(optional only if you want to manage Google Groups)*
+9. Automate task by creating a crontab entry for each task
 
 If you have done everything correctly you should have a database with
 a few basic collections covering all your members.
