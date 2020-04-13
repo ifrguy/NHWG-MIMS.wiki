@@ -1,4 +1,5 @@
 * [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-mims)
+* [MongoDB](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#mongodb)
 
 ### Installing MIMS
 
