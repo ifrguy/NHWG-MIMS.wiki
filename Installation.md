@@ -14,9 +14,10 @@ cover installion on Linux.
 4. Install MongoDB and configure
 5. Add users, roles and privileges to MongoDB
    * each task requires a user with appropriate privileges
-6. Configure each of the NHWG-MIMS components scripts
-7. Use the capwatch2.py script to download the CAPWATCH data.
-8. Seed the database with collections using the mongoseed.js script
+6. Seed the database with collections using the mongoseed.js script
+7. Configure each of the NHWG-MIMS component scripts
+8. Use the capwatch2.py script to download the CAPWATCH data.
+
 9. Process and load the CAPWATCH collections
     * GetTables
     * ImportTables
