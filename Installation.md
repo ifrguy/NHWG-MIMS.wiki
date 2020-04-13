@@ -36,7 +36,7 @@ After all it's just reporting.
 
 #### Basic MongoDB users and privileges
 
-* dba - system level, all privileges over the entire Monogo instance
+* dba - system level, all privileges over the entire Mongo instance
 * dba - database level, only has privileges on the database
 * importer - database level, read/write/update
   * restrict to collections in the database
