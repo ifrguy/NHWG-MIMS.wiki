@@ -1,3 +1,5 @@
+* [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#Installing MIMS)
+
 ### Installing MIMS
 
 Installing NHWG-MIMS a few basic steps.  These instructions will only
