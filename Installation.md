@@ -1,1 +1,35 @@
 ### Installing MIMS
+
+Installing NHWG-MIMS a few basic steps.  These instructions will only
+cover installion on Linux.
+
+1. Download a ZIP file of NHWG-MIMS from the [repository](https://github/ifrguy/NHWG-MIMS)
+   * Click on the "Clone or download" button
+2. Copy the ZIP file to where you want it
+3. On the target system unpack the ZIP file
+4. Rename the directory tree to something meaningful
+5. Install MongoDB and configure
+6. Add users, roles and privileges to MongoDB
+   * each task requires a users with appropriate privileges
+7. Configure each of the NHWG-MIMS components scripts
+8. Use the capwatch2.py script to download the CAPWATCH data.
+9. Seed the database with collections using the mongoseed.js script
+10. Process and load the CAPWATCH collections
+    * GetTables
+    * ImportTables
+    * ImportGoogle
+
+If you have done everything correctly you should have a database with
+a few basic collections covering all your members.
+
+##NOTES
+Installation and configuration of MongoDB is beyond the scope of this
+document.  It is highly advised that you always operate MongoDB with
+security enabled and setup appropriate users, roles, and privileges.
+At a minimum you should setup MongoDB with two super DBA's.  One super
+DBA that has root privileges over the entire Mongo instance, and a
+second DBA that has management of only the particular MIMS database.
+Do not give a function anymore privileges and access than absolutely
+necessary.  As an example scripts in the **Reports** directory can be
+granted read access to *most* collections, but not write or update.
+After all it's just reporting.
