@@ -8,17 +8,16 @@ cover installion on Linux.
 
 1. Download a ZIP file of NHWG-MIMS from the [repository](https://github/ifrguy/NHWG-MIMS)
    * Click on the "Clone or download" button
-2. Copy the ZIP file to where you want it
-3. On the target system unpack the ZIP file
-4. Rename the directory tree to something meaningful
+2. On the target system unpack the ZIP file
+3. Rename the directory tree to something meaningful
    * Or you can simply move the *src* directory to where you want it
-5. Install MongoDB and configure
-6. Add users, roles and privileges to MongoDB
+4. Install MongoDB and configure
+5. Add users, roles and privileges to MongoDB
    * each task requires a user with appropriate privileges
-7. Configure each of the NHWG-MIMS components scripts
-8. Use the capwatch2.py script to download the CAPWATCH data.
-9. Seed the database with collections using the mongoseed.js script
-10. Process and load the CAPWATCH collections
+6. Configure each of the NHWG-MIMS components scripts
+7. Use the capwatch2.py script to download the CAPWATCH data.
+8. Seed the database with collections using the mongoseed.js script
+9. Process and load the CAPWATCH collections
     * GetTables
     * ImportTables
     * ImportGoogle
