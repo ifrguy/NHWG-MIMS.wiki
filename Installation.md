@@ -10,7 +10,7 @@ cover installion on Linux.
 4. Rename the directory tree to something meaningful
 5. Install MongoDB and configure
 6. Add users, roles and privileges to MongoDB
-   * each task requires a users with appropriate privileges
+   * each task requires a user with appropriate privileges
 7. Configure each of the NHWG-MIMS components scripts
 8. Use the capwatch2.py script to download the CAPWATCH data.
 9. Seed the database with collections using the mongoseed.js script
@@ -33,3 +33,14 @@ Do not give a function anymore privileges and access than absolutely
 necessary.  As an example scripts in the **Reports** directory can be
 granted read access to *most* collections, but not write or update.
 After all it's just reporting.
+
+#### Basic MongoDB users and privileges
+
+* dba - system level, all privileges over the entire Monogo instance
+* dba - database level, only has privileges on the database
+* importer - database level, read/write/update
+  * restrict to collections in the database
+* groupmgr - database level, read only, member related collections only
+* reporter - database level, read only, collections as necessary
+
+
