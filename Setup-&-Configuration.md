@@ -1,5 +1,7 @@
 [File Structure & Organization](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#file-structure--organization)
+
 [Setup](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#setup)
+
 [Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#configuration)
 
 ### File Structure & Organization
