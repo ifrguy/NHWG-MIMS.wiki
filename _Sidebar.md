@@ -15,7 +15,11 @@
   * [Basic MongoDB Users and Privileges](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#basic-mongodb-users-and-privileges)
 
 [Setup and Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration)
+ *[File Structure & Organization](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#file-structure--organization)
+ * [Setup](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#setup)
+ * [Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#configuration)
 
 ### Operation Guide
+
 
 [Operations Reference](https://github.com/ifrguy/NHWG-MIMS/wiki/Operations-Reference)
