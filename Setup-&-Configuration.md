@@ -1,8 +1,6 @@
-[File Structure & Organization](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#file-structure--organization)
-
-[Setup](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#setup)
-
-[Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#configuration)
+* [File Structure & Organization](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#file-structure--organization)
+* [Setup](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#setup)
+* [Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#configuration)
 
 ### File Structure & Organization
 MIMS is organized around a very simple hierarchy that isolates various tasks for ease of management.  In general you should create the MIMS directories under a user account that will be used to run and manage the application, mims is a good mnemonic choice for the user account.  The recommended structure is a base directory with sub-directories for various other MIMS tasks.  You will definitely want to separate your working set from any development.
