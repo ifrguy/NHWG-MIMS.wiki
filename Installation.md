@@ -31,7 +31,7 @@ cover installion on Linux.
 If you have done everything correctly you should have a database with
 a few basic collections covering all your members.
 
-### Installing [GAMADV-XTD](https://github.com/taers232c/GAMADV-XTD3)
+### Installing GAMADV-XTD
 
 Installing GAM is a complex process refer to the wiki
 [GAMADV-XTD](https://github.com/taers232c/GAMADV-XTD3/wiki/How-to-Install-Advanced-GAM)
