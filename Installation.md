@@ -59,10 +59,16 @@ After all it's just reporting.
 
 #### Basic MongoDB users and privileges
 
+Admin level users are created in the "admin" database and
+authenticated against that database.
+
+admin db level users:
 * dba - system level, all privileges over the entire Mongo instance
   * read/write/update any database or collection
   * add/remove databases or collections
   * add/remove/modify users, roles over all database
+
+MIMS application level users are created in the wing database
 * dba - database level, only has privileges on the database
   * read/write/update, database level only
   * add/remove databases or collections
