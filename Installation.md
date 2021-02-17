@@ -1,5 +1,6 @@
 * [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-mims)
-* [MongoDB](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#mongodb)
+* [Installing GAMADV-XTD](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#ginstalling-gamadv-xtd)
+* [MongoDB](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-mongodb)
 
 ### Installing MIMS
 
@@ -30,7 +31,7 @@ cover installion on Linux.
 If you have done everything correctly you should have a database with
 a few basic collections covering all your members.
 
-### Install [GAMADV-XTD](https://github.com/taers232c/GAMADV-XTD3)
+### Installing [GAMADV-XTD](https://github.com/taers232c/GAMADV-XTD3)
 
 Installing GAM is a complex process refer to the wiki
 [GAMADV-XTD](https://github.com/taers232c/GAMADV-XTD3/wiki/How-to-Install-Advanced-GAM)
@@ -45,7 +46,7 @@ Once GAMADV-XTD is installed on your local system you can use it to do
 many tasks directly from your terminal without the necessity of
 logging in to the WorkSpace admin console.
 
-### MongoDB
+### Installing MongoDB
 Installation and configuration of MongoDB is beyond the scope of this
 document.  It is highly advised that you always operate MongoDB with
 security enabled and setup appropriate users, roles, and privileges.
