@@ -17,7 +17,7 @@ cover installion on Linux.
    * Add users, roles and privileges to MongoDB
    * each task requires a user with appropriate privileges
 5. Seed the database with collections using the mongoseed.js script
-6. Configure each of the NHWG-MIMS component scripts
+6. Configure each of the NHWG-MIMS component scripts see [Setup and Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration)
 7. Use the capwatch2.py script to download the CAPWATCH data.
    * you will need approval of your Commander to use the downloader
 8. Process and load the CAPWATCH and Google collections
