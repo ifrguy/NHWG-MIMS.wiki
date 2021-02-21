@@ -1,3 +1,5 @@
+### Installation and Quick Start
+
 This is intended to give you a quick overview of the steps and pieces
 needed to get MIMS installed.  For details on specific parts of the
 process see [Setup and
@@ -17,7 +19,8 @@ cover installion on Linux.
 1. Download a tar or ZIP file from NHWG-MIMS from the [repository](https://github/ifrguy/NHWG-MIMS/releases) "Latest release"
 2. On the target system unpack the tar or ZIP file.
 3. Rename the directory tree to something meaningful like your wing
-   * Or you can simply move the *src* sub-directory to where you want it
+   * Or you can simply move the *src* sub-directory to where you want
+   it and rename it to something more appropriate.
 4. Install MongoDB and configure
    * Add users, roles and privileges to MongoDB
    * each task requires a user with appropriate privileges
