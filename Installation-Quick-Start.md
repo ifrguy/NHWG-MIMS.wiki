@@ -22,22 +22,27 @@ cover installion on Linux.
    * Or you can simply move the *src* sub-directory to where you want
    it and rename it to something more appropriate.
 4. Install MongoDB and configure
+   * Use the MongoShell to login and setup your DB
    * Add users, roles and privileges to MongoDB
    * each task requires a user with appropriate privileges
-5. Seed the database with collections using the mongoseed.js script
-6. Configure each of the NHWG-MIMS component scripts see [Setup and Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration)
-7. Use the capwatch2.py script to download the CAPWATCH data.
+   * Seed the database with collections using the mongodb-seed.js
+   script
+   * After you've setup the database enable security in the monogdb
+   config file usually in /etc/mongod.conf and restart mongodb.
+5. Configure each of the NHWG-MIMS component scripts see [Setup and Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration)
+6. Use the capwatch2.py script to download the CAPWATCH data.
    * you will need approval of your Commander to use the downloader
-8. Process and load the CAPWATCH and Google collections
+7. Process and load the CAPWATCH and Google collections
     * getTables
     * importTables -u
     * importGoogle -Du
     * importGroups *(optional only if you want to manage Google Groups)*
-9. Automate tasks by creating a crontab entry for each task
+8. Automate tasks by creating a crontab entry for each task
    * a sample crontab is included *
 
 If you have done everything correctly you should have a database with
-a few basic collections covering all your members.
+a few basic collections covering all your members.  Remember this is a
+rought outline.
 
 ### Installing [GAMADV-XTD](https://github.com/taers232c/GAMADV-XTD3)
 
@@ -64,7 +69,7 @@ second DBA that has management of only the particular MIMS database.
 Do not give a function anymore privileges and access than absolutely
 necessary.  As an example scripts in the **Reports** directory can be
 granted read access to *most* collections, but not write or update.
-After all it's just reporting.
+After all it's just reporting. For detailed information visit the [MongoDB Doc's](https://docs.mongodb.com/manual/)
 
 #### Basic MongoDB users and privileges
 
@@ -77,7 +82,7 @@ admin db level users:
   * add/remove databases or collections
   * add/remove/modify users, roles over all database
 
-MIMS application level users are created in the wing database
+MIMS application level users are created in your wing database
 * dba - database level, only has privileges on the database
   * read/write/update, database level only
   * add/remove databases or collections
