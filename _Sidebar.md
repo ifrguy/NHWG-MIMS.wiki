@@ -9,10 +9,10 @@
  * [Requirements](https://github.com/ifrguy/NHWG-MIMS/wiki/Overview-and-Architecture#requirements)
  * [Optional tools](https://github.com/ifrguy/NHWG-MIMS/wiki/Overview-and-Architecture#optional-tools)
 
-[Installation Quick Start](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation)
- * [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-mims)
+[Installation Quick Start](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation-Quick-Start)
+ * [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation-Quick-Start#installing-mims)
  * [MongoDB](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#mongodb)
-  * [Basic MongoDB Users and Privileges](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#basic-mongodb-users-and-privileges)
+  * [Basic MongoDB Users and Privileges](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation-Quick-Start#basic-mongodb-users-and-privileges)
 
 [Setup and Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration)
  * [File Structure & Organization](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration#file-structure--organization)
