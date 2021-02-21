@@ -1,3 +1,8 @@
+This is intended to give you a quick overview of the steps and pieces
+needed to get MIMS installed.  For details on specific parts of the
+process see [Setup and
+Configuration](https://github.com/ifrguy/NHWG-MIMS/wiki/Setup-&-Configuration).
+
 * [Installing MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-mims)
 * [Installing GAMADV-XTD](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-gamadv-xtd)
 * [MongoDB](https://github.com/ifrguy/NHWG-MIMS/wiki/Installation#installing-mongodb)
