@@ -15,7 +15,7 @@ Installing NHWG-MIMS a few basic steps.  These instructions will only
 cover installion on Linux.
 
 0. Create a Linux system, add necessary users.
-   * You can use an inexpensive cloud instance like [DigitalOcean](https::/digitalocean.com)
+   * You can use an inexpensive cloud instance like [DigitalOcean](https://digitalocean.com)
 1. Download a tar or ZIP file from NHWG-MIMS from the [repository](https://github.com/ifrguy/NHWG-MIMS/releases) "Latest release"
 2. On the target system unpack the tar or ZIP file.
 3. Rename the directory tree to something meaningful like your wing
