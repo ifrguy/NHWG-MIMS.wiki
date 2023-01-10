@@ -3,7 +3,7 @@
  * [Overview](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#overview)
  * [Scheduling MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#scheduling-mims)
  * [Temporal Ordering](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#temporal-ordering)
- * [Files](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#files)
+
 ***
 
 #### Overview ####
@@ -87,9 +87,4 @@ CODEREDHOME=/home/mims/work/WING/CodeRed<br/>
 10 5 1 * * echo Monthly Expiration Reports;cd $REPORTHOME;./Expiration-Report-Gen;echo Done.<br/>
 0 17 15 * * cd $CODEREDHOME;./allOPSQuals<br/>
 <br/>
-
-
-***
-
-#### Files ####
 
