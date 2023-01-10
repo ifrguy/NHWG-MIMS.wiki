@@ -93,6 +93,5 @@ WINGHOME=/home/mims/work/WING<br/>
 0 5 * * * echo Mailing list Gen;cd $REPORTHOME;./Mailing-List-Gen<br/>
 05 5 * * 7 echo Weekly New Member Report;cd $REPORTHOME;./New-Members-Report-Gen;echo Done.<br/>
 10 5 1 * * echo Monthly Expiration Reports;cd $REPORTHOME;./Expiration-Report-Gen;echo Done.<br/>
-0 17 15 * * cd $CODEREDHOME;./allOPSQuals<br/>
 <br/>
 
