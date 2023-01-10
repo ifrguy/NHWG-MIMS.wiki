@@ -3,8 +3,7 @@
  * [Overview](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#overview)
  * [Scheduling MIMS](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#scheduling-mims)
  * [Temporal Ordering](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#temporal-ordering)
- * [Sample crontab](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#Sam
-ple-crontab)
+ * [Sample crontab](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs#Sample-crontab)
 
 ***
 
