@@ -59,7 +59,7 @@ This will load the file as your crontab schedule.
 When setting up your job scheduling it is important to keep in mind
 that the MongoDB database must be up-to-date prior to running any
 management programs.  As an example before *mims.py* is invoked it is
-necessary that membership information be up-to-date with eServices
+necessary that membership information be up to date with the latest eServices
 information, and the Google Workspace information also be
 synchronized.  This is also true of other functions such as group
 management.

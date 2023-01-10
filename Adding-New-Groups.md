@@ -58,10 +58,10 @@ In both cases template files are provided to ease creating new group classes.
 
 ***
 
-### Adding Wing Groups###
+### Adding Wing Groups ###
 
 ***
 
-### Adding Unit Groups###
+### Adding Unit Groups ###
 
 
