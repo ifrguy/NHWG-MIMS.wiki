@@ -9,6 +9,13 @@
 
 #### Overview ####
 
+MIMS and its suite of scripts do not automatically invoke themselves.
+In order for anything to happen in the MIMS world the scripts must be
+invoked, this is accomplished by the system job scheduler *cron*.  Jobs
+are scheduled by including job information in the *crontab*.  Once a
+*crontab* is installed things will happen automatically on the
+programmed schedule.
+
 ***
 
 #### Scheduling MIMS ####
@@ -65,7 +72,7 @@ information, and the Google Workspace information also be
 synchronized.  This is also true of other functions such as group
 management.
 
-### Sample crontab ###
+#### Sample crontab ####
 
 
 SHELL=/bin/bash<br/>
