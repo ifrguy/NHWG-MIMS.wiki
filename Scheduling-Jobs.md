@@ -70,7 +70,8 @@ management programs.  As an example before *mims.py* is invoked it is
 necessary that membership information be up to date with the latest eServices
 information, and the Google Workspace information also be
 synchronized.  This is also true of other functions such as group
-management.
+management.  It is therefore critical that the *crontab* entries be
+ordered temporally to assure things happen in the correct order. 
 
 #### Sample crontab ####
 
@@ -82,7 +83,6 @@ PATH=/home/mims/bin:/home/mims/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sb
 REPORTHOME=/home/mims/work/WING/Reports<br/>
 MIMSHOME=/home/mims/work/WING/MIMS<br/>
 WINGHOME=/home/mims/work/WING<br/>
-CODEREDHOME=/home/mims/work/WING/CodeRed<br/>
 <br/>
 0 3 * * * cd $MIMSHOME;./jobexec<br/>
 0 0 * * * cd $MIMSHOME;./capwatch2.py -v<br/>
