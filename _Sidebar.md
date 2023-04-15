@@ -26,7 +26,7 @@
  * [MIMS User Management](https://github.com/ifrguy/NHWG-MIMS/wiki/MIMS-User-Management)
  * [eServices Import](https://github.com/ifrguy/NHWG-MIMS/wiki/eServices-Import)
  * [Google Workspace User Management](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Workspace-User-Management)
- * [Google Groups Management](https://github.com/ifrguy/NHWG-MIMS/wiki/Groups-Management)
+ * [Google Groups Management](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management)
  * [Reports](https://github.com/ifrguy/NHWG-MIMS/wiki/Reports)
  * [Scheduling Jobs](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs)
  * [Doing Things from the Command Line](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line)
