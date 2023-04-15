@@ -36,7 +36,7 @@ Workspace data, filtering, and sending it to the database.  Handling
 eServices data was covered in [eServices Import](https://github.com/ifrguy/NHWG-MIMS/wiki/eServices-Import).
 The *importGoogle* script uses *GAMADV-XTD3* to pull all customer user account
 from Workspace in **JSON** *(JavaScript Object Notation)* form.  It then
-does some minor edits to get dates in to ISO date form for MongoDB.
+does some minor edits to get dates into ISO date form for MongoDB.
 
 ***
 
