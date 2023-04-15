@@ -39,7 +39,7 @@ Add the name of the eServices table you wish to import to the
 
 #### Step 2 ####
 
-You will need to tell *imporTables* which field or fields will be used
+You will need to tell *importTables* which field or fields will be used
 to compare incoming records to exsiting records in order to determine
 if the currently considered record should be update, or a new record
 inserted into the collection.
@@ -50,9 +50,10 @@ keyed by the name of the table you wish to import followed by the
 fields to compare.
 
 As an example the *Member* table needs only the members CAPID to
-determine if a new record should be inserted. As you can see in the
-example below the *Member* table lists only the 'CAPID' field.  You
-may need additional fields for other records.
+determine if a new record should be inserted, or an existing record
+updated. As you can see in the example below the *Member* table lists
+only the 'CAPID' field.  You may need additional fields for other
+records.
 
 ```
 UPFIELDS[Member]='CAPID'
@@ -67,13 +68,14 @@ importer how to type each field when importing.  So, for example the
 imported as a 32-bit integer value.  The example below shows an
 excerpt from the *Member.types* file:
 
-
+**Member.types file:**
+```
 CAPID.int32()<br/>
 NameLast.string()<br/>
 NameFirst.string()<br/>
 NameMiddle.string()<br/>
 NameSuffix.string()<br/>
-
+```
 
 The types are MongoDB specific and tell the MongoDB importer how to
 type each field.  There are many types ranging from booleans, strings,
