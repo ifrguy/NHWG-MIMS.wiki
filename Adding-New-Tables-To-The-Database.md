@@ -55,8 +55,16 @@ updated. As you can see in the example below the *Member* table lists
 only the 'CAPID' field.  You may need additional fields for other
 records.
 
+**UPFIELDS excerpt from the *importTables.conf* file:**
 ```
+declare -A UPFIELDS
+UPFIELDS[Commanders]='ORGID'
 UPFIELDS[Member]='CAPID'
+UPFIELDS[MbrContact]='CAPID,Type,Priority'
+UPFIELDS[MbrAddresses]='CAPID,Type,Priority'
+UPFIELDS[MbrAchievements]='CAPID,AchvID'
+UPFIELDS[DutyPosition]='CAPID,Duty,FunctArea,Lvl,Asst,ORGID'
+UPFIELDS[equipment]='assetcd'
 ```
 
 #### Step 3 ####
