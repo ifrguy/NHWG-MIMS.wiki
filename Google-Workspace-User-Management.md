@@ -69,7 +69,7 @@ information.
 You can run MIMS from the command line, from the *MIMS*
 subdirectory. Example: print the help information.
 
-MIMS> ./mims.py help<br/>
+MIMS> **./mims.py help**<br/>
 Summary:<br/>
 ./mims.py  job [arg ...]<br/>
 Version: v2.0.0<br/>
