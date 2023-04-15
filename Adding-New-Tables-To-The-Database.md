@@ -55,7 +55,7 @@ updated. As you can see in the example below the *Member* table lists
 only the 'CAPID' field.  You may need additional fields for other
 records.
 
-**UPFIELDS excerpt from the *importTables.conf* file:**
+**UPFIELDS associative array from the *importTables.conf* file:**
 ```
 declare -A UPFIELDS
 UPFIELDS[Commanders]='ORGID'
