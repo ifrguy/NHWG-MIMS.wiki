@@ -45,7 +45,7 @@ a wealth of information one what can be done on the Workspace
 platform.  This is a topic too deep and broad to discuss in this short
 document.
 
-Report in the MIMS command line world are written in two parts.  The
+Reports in the MIMS command line world are written in two parts.  The
 first part is the MongoDB Javascript code to query and produce the
 data. The second part is a *bash* shell script used to wrap the call
 to the MongoDB shell *(mongosh or mongo)*.  The *bash* shell script
