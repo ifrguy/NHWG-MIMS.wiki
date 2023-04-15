@@ -9,7 +9,7 @@ This section give the basic overview of how MIMS manages user accounts.
 [Configuring mims.py](https://github.com/ifrguy/NHWG-MIMS/wiki/MIMS-User-Management#configuring-mims.py)<br/>
 
 ***
-See also: [Google Workspace User Management](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management)
+See also: [Google Workspace User Management](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Workspace-User-Management)
 ***
 
 #### MIMS Purpose & Description ####
