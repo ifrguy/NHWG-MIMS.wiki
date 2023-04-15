@@ -17,7 +17,7 @@ database looking for new members and members whose memberships have
 expired.  MIMS then issues *GAMADV-XTD3* commands to call the Google
 Directory API as appropriate to add new user, suspend user and remove
 user accounts.  For each command MIMS prepares a *.job* file which is
-saved to the job queue in the *MIMS.job* subdirectory. These jobs are
+saved to the job queue in the *MIMS/job* subdirectory. These jobs are
 picked up and executed later by the *jobexec* script. *jobexec* is a
 regularly scheduled CRON job.  In adddition MIMS contains a few
 ancillary function to allow the administrator to synchronize member
