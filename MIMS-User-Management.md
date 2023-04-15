@@ -30,7 +30,7 @@ below (the job list can be optained by invoking *./mims.py* from the
 command line in the MIMS subdirectory).
 
 
-./mims.py help<br/>
+$> **./mims.py help**<br/>
 Summary:<br/>
 ./mims.py  job [arg ...]<br/>
 Version: v2.0.0<br/>
