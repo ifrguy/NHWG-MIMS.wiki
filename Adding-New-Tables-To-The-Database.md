@@ -67,6 +67,13 @@ UPFIELDS[DutyPosition]='CAPID,Duty,FunctArea,Lvl,Asst,ORGID'
 UPFIELDS[equipment]='assetcd'
 ```
 
+During the import tables run the appropriate comparison fields are
+selected by the table name and supplied to the *mongoimport* utility.
+The *mongoimport* will use the supplied field names to determine if
+there is an existing record, if so it will be updated with the new
+data from the input CSV file, if no matching record is found
+*mongoimport* will insert an new record into the database.
+
 #### Step 3 ####
 
 Each table has associated with it a *types* file that tells the
@@ -76,7 +83,7 @@ importer how to type each field when importing.  So, for example the
 imported as a 32-bit integer value.  The example below shows an
 excerpt from the *Member.types* file:
 
-**Member.types file:**
+**Member.types (excerpt) file:**
 ```
 CAPID.int32()<br/>
 NameLast.string()<br/>
@@ -92,8 +99,8 @@ types [here](https://www.mongodb.com/docs/database-tools/mongoimport/#std-option
 
 **NOTES:**
 
- 1. Typing is for importing **CSV** files **only**. JSON files are typed
-    by the standard JSON typing rules.<br/>
+ 1. Typing is **only** used when importing **CSV** files, **JSON**
+    files are typed by the standard JSON typing rules.<br/>
  2. Typing is mandatory. If a table does not have and associated
     *types* definiton file the import will fail with an error.<br/>
 
