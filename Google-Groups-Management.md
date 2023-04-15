@@ -8,6 +8,8 @@
   * [Files](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management#files)
   
 ***
+See also: [Adding New Groups](https://github.com/ifrguy/NHWG-MIMS/wiki/Adding-New-Groups)
+***
 
 #### Overview ####
 
