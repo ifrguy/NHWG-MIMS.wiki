@@ -3,7 +3,7 @@
 
   * [Overview](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management#overview)
   * [Requirements](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management#requirements)
-  * [Wing Groups](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management#wing-groups)
+  * [Wing (Top-level) Groups](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management#wing-groups)
   * [Unit Groups](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management#unit-groups)
   * [Files](https://github.com/ifrguy/NHWG-MIMS/wiki/Google-Groups-Management#files)
   
@@ -36,7 +36,7 @@ the Workspace account domain.
 
 ***
 
-#### Wing Groups ####
+#### Wing (Top-level) Groups ####
 
 All wing (top-level) groups are managed by a small set of MongoDB
 JavaScript classes.  Each class manages a single group, e.g. Pilots by
