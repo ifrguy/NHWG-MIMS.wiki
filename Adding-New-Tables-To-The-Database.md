@@ -104,9 +104,7 @@ types [here](https://www.mongodb.com/docs/database-tools/mongoimport/#std-option
  2. Typing is mandatory. If a table does not have and associated
     *types* definiton file the import will fail with an error.<br/>
 
-#### Step 4 ####
-
-This step is optional.
+#### Step 4 *(optional)* ####
 
 Each imported table may have an associated *pre* and *post* MongoDB
 javascript file.  It is not required, but gives you the opportunity to
