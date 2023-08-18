@@ -5,7 +5,7 @@
    * [Importing CAP Data](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#importing-cap-data)
    * [Importing Google Workspace
      Data](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#importing-google-workspace-data)
-   * [Out of Band Tasks](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#Out-of-Band-Tasks)
+   * [Out of Band Tasks](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#out-of-band-tasks)
  * [Files](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#files)
 
 ***
@@ -180,8 +180,24 @@ file *GoogleGroup.csv* and then imported into the MongoDB collection
 
 #### Out of Band Tasks ####
 
-As a sysadmin sometimes it is necessary to preform tasks out of their
-normally scheduled times.
+As a sysadmin sometimes it is necessary to preform tasks outside of
+their normally scheduled times, or tasks that are not automatically
+run. Out of band tasks are maintenance tasks that are performed
+outside of their normal scheduling or only occasionally to keep some
+database collections accurate.  Out of band tasks including: cleaning
+expired accounts that didn't get cleared, synchronizing some member
+eServices information with the Google Workspace account, e.g. member
+type, and unit. In band tasks: user account create, suspend,
+unsuspend, remove. In band tasks are normally handled as *cron*
+jobs. [See: Scheduling Jobs](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling-Jobs)
+
+All of the above tasks are preformed by the *mims.py* command.  Under
+normal circumstances the in band tasks are performed as scheduled
+jobs, however, they can also be run manually when necessary.  Here we
+will only consider the additional MIMS commands use to synchronize
+some eServices member data with the Google Workspace accounts and the
+sweeping of membership accounts that have expired, but for some reason
+were not removed in previous account removal operations.
 
 ### Files ###
 
