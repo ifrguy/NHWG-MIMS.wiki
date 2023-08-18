@@ -46,9 +46,10 @@ sub-jobs<br/>
 *UnSuspend* - Reactivate wing accounts for re-upped members.<br/>
 SweepExpired - Maintenance: purge expired members not already removed,
 args: [lookback days].<br/>
-*CheckOrgUnit* - Compares CAPWATCH organizational unit to Google and
+*CheckOrgUnit* - [DEPRECATED]Compares CAPWATCH organizational unit to Google and
 updates Google if different<br/>
-*CheckMemberType* - Compares CAPWATCH member type to Google and updates Google if different<br/>
+*CheckMemberType* - [DEPRECATED]Compares CAPWATCH member type to Google and updates Google if different<br/>
+*CheckGoogle* - Compares CAPWATCH to Google and updates Google (organizational unit and member type) if different
 
 ***
 
