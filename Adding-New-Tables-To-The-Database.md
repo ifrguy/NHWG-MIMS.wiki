@@ -47,7 +47,7 @@ ARC=unzip
 MAX_ZIP_AGE=23
 
 # Default Zip file
-ZIP=$HOME/downloads/NHWG.zip
+ZIP=$HOME/downloads/example.zip
 
 # List of Tables to extract
 TABLES="Commanders Member MbrContact MbrAddresses MbrAchievements DutyPosition equipment"
