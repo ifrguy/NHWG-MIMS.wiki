@@ -152,8 +152,7 @@ Again these are optional scripts.
 #### Finally ####
 
 Once you have completed all the prerequesites above you are ready to
-import your new table using the process outlined in
-[Doing Things From The Command Line](httpd://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line)
+import your new table using the process outlined in [Doing Things From The Command Line](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line)
 
 ***
 
