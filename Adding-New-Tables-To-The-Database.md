@@ -37,6 +37,22 @@ following steps:
 Add the name of the eServices table you wish to import to the
 **TABLES** list in the *getTables.conf* configuration file.
 
+```
+# getTables configuration options
+
+# Archiver - application to unzip/decompress CAPWATCH download
+ARC=unzip
+
+# Max age in hours after which the zip archive is considered stale (expired)
+MAX_ZIP_AGE=23
+
+# Default Zip file
+ZIP=$HOME/downloads/NHWG.zip
+
+# List of Tables to extract
+TABLES="Commanders Member MbrContact MbrAddresses MbrAchievements DutyPosition equipment"
+```
+
 #### Step 2 ####
 
 You will need to tell *importTables* which field or fields will be used
