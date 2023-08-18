@@ -3,7 +3,9 @@
  * [Overview](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#overview)
  * [Scenarios](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#scenarios)
    * [Importing CAP Data](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#importing-cap-data)
-   * [Importing Google Workspace Data](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#importing-google-workspace-data)
+   * [Importing Google Workspace
+     Data](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#importing-google-workspace-data)
+   * [Out of Band Tasks](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#Out-of-Band-Tasks)
  * [Files](https://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#files)
 
 ***
@@ -132,8 +134,10 @@ Workspace data has not be downloaded yet and will instruct
 *importGoogle* assumes the import file is a JSON file and is named
 **Google.json**, this is not currently optional.
 
-**$> ./importGoogle -D**
+**$> ./importGoogle -D -c**
 
+The above command tells the importer to download all the Google
+Workspace accounts and clear the *Google* collection prior to importing.
 The *-D* option tells the importer to attempt to download all of the
 accounts to the local file **"Google.json"** and perform some minor
 filtering.  Once the download has completed *importGoogle* will import
@@ -141,12 +145,13 @@ that account data into the MongoDB collection *Google*, if the
 collection does not exist it is created.  By default *importGoogle*
 performs and "upsert" operation, that is if a record exists it will be
 updated, if the record does not exist it is created in the database.
-Other options include the *-c* clear collection before importing, this
-can be handy if you need to restart the Google collection if it has
-become corrupted or damaged in some way.  You can see other options by
-using the *-h* help option.
+The *-c* option clears the collection before importing, this should be
+done on each import to assure that deleted accounts are not
+retained. It can also be handy if you need to restart the Google
+collection if it has become corrupted or damaged in some way.  You can
+see other options by using the *-h* help option.
 
-#### Import Groups ###
+#### Import Groups ####
 
 As in previous examples we assume the base name of **WING** for the
 top-level directory and you must be standing in the **MIMS**
@@ -173,10 +178,14 @@ If successful the Workspace groups will be downloaded to the local
 file *GoogleGroup.csv* and then imported into the MongoDB collection
 *GoogleGroups*.
 
+#### Out of Band Tasks ####
+
+As a sysadmin sometimes it is necessary to preform tasks out of their
+normally scheduled times.
 
 ### Files ###
 
-These files are located in the **MIM** sub-directory
+These files are located in the **MIMS** sub-directory
 
  * *importGoogle* - Google Workspace accounts importer.
   * *importGoogle.conf* - Configuration file
