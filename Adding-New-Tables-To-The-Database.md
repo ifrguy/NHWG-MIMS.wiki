@@ -85,11 +85,11 @@ excerpt from the *Member.types* file:
 
 **Member.types (excerpt) file:**
 ```
-CAPID.int32()<br/>
-NameLast.string()<br/>
-NameFirst.string()<br/>
-NameMiddle.string()<br/>
-NameSuffix.string()<br/>
+CAPID.int32()
+NameLast.string()
+NameFirst.string()
+NameMiddle.string()
+NameSuffix.string()
 ```
 
 The types are MongoDB specific and tell the MongoDB importer how to
