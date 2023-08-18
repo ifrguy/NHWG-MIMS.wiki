@@ -153,7 +153,7 @@ Again these are optional scripts.
 
 Once you have completed all the prerequesites above you are ready to
 import your new table using the process outlined in [Doing Things From
-The Command Line](httpd://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line#importing-cap-data)
+The Command Line](httpd://github.com/ifrguy/NHWG-MIMS/wiki/Doing-Things-From-The-Command-Line)
 
 ***
 
