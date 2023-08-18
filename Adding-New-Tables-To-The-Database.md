@@ -29,8 +29,8 @@ you will need to create scripts capable of handling those datasets.
 
 Adding a new eServices *(CAPWATCH)* table to the MongoDB database consists of the
 four steps.
-####Steps####
 
+#### Steps ####
 * Updating the TABLES variable in *getTables.conf*
 * Adding the comparision fields to the UPFIELDS array in
   *importTables.conf*
