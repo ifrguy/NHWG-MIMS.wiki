@@ -27,7 +27,7 @@ you will need to create scripts capable of handling those datasets.
 
 ### Adding a Table ###
 
-Adding a new eService *(CAPWATCH)* table to the MongoDB database consists of the
+Adding a new eServices *(CAPWATCH)* table to the MongoDB database consists of the
 following steps:
 
 *The order is not really important, but all steps must be completed.*
