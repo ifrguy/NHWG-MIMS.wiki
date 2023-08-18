@@ -136,7 +136,7 @@ By convention *pre* and *post* script files must be named for the
 table they are associated with and have the suffix *-pre* or *-post*
 depending on which operation is to be preformed.
 
-Example: the *DutyPostion* table has an associate pre processing
+Example: the *DutyPostion* table has an associated pre processing
 script. The DutyPosition *pre* script clears the entire MongoDB
 collection prior to importing.
 
