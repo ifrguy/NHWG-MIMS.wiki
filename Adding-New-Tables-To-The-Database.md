@@ -146,7 +146,7 @@ db=db.getSiblingDB("WING");
 db.DutyPosition.deleteMany({});;
 ```
 These scripts may contain any valid MongoDB javascript, but they are
-limited in power by the MongoDB the privileges of the user that calls them.
+limited in power by the privileges of the user that calls them.
 Again these are optional scripts.
 
 #### Finally ####
