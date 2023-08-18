@@ -134,11 +134,17 @@ javascript file.  It is not required, but gives you the opportunity to
 preform some database operations before and after importing a table.
 By convention *pre* and *post* script files must be named for the
 table they are associated with and have the suffix *-pre* or *-post*
-depending on which operation is to be preformed.  Example: the
-*DutyPostion* table has an associate pre processing script named:
+depending on which operation is to be preformed.
+
+Example: the *DutyPostion* table has an associate pre processing
+script. The DutyPosition *pre* script clears the entire MongoDB
+collection prior to importing.
 
 **DutyPosition-pre.js**
-
+```
+db=db.getSiblingDB("WING");
+db.DutyPosition.deleteMany({});;
+```
 These scripts may contain any valid MongoDB javascript, but they are
 limited in power by the MongoDB user privileges that calls them.
 Again these are optional scripts.
