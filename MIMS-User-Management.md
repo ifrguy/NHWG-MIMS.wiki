@@ -33,7 +33,7 @@ command line in the MIMS subdirectory).
 $> **./mims.py help**<br/>
 Summary:<br/>
 ./mims.py  job [arg ...]<br/>
-Version: v2.0.0<br/>
+Version: v2.0.4<br/>
 Available jobs:<br/>
 *help* - Prints this message.<br/>
 *NewMembers* - Abastract class does nothing, holds machinery for
