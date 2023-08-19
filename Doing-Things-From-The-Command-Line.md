@@ -210,7 +210,7 @@ generally set up to be run on any schedule.  As with other MIMS
 functions we will need to be standing in the direcotory where the
 command resides, in this case the MIMS directory.
 
-**$> cd Wing/MIMS**
+**$> cd Wing/MIMS**<br/>
 **$> ./mims.py SweepExpired**
 
 The above will change the working directory to the MIMS directory and
