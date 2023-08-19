@@ -231,6 +231,6 @@ These files are located in the **MIMS** sub-directory
  * *mims_conf.py* - MIMS configuration file
  * *credentials.py* - MongoDB user credentials for mims.py.
  
-**Security Note:** The *importcreds* file should only be readable by
-the MIMS user account.
+**Security Note:** The *importcreds* and *credentials.py* files should
+only be readable by the MIMS user account.
 
