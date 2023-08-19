@@ -193,11 +193,30 @@ jobs. [See: Scheduling Jobs](https://github.com/ifrguy/NHWG-MIMS/wiki/Scheduling
 
 All of the above tasks are preformed by the *mims.py* command.  Under
 normal circumstances the in band tasks are performed as scheduled
-jobs, however, they can also be run manually when necessary.  Here we
-will only consider the additional MIMS commands use to synchronize
-some eServices member data with the Google Workspace accounts and the
-sweeping of membership accounts that have expired, but for some reason
-were not removed in previous account removal operations.
+jobs, however, they can also be run manually when necessary.  All MIMS
+applications are implemented with command line interfaces, so they can
+all be run manually as needed.
+
+In this section we will only consider the additional MIMS commands used
+to synchronize some eServices member data with the Google Workspace
+accounts and the sweeping of membership accounts that have expired,
+but for some reason were not removed in previous account removal
+operations.
+
+As an example let's run the command to sweep the database for expired
+memberships and issue a batch to clean up the Workspace account. The
+*mims.py* application offers a job "SweepExpired", this job is not
+generally set up to be run on any schedule.  As with other MIMS
+functions we will need to be standing in the direcotory where the
+command resides, in this case the MIMS directory.
+
+**$> cd Wing/MIMS**
+**$> ./mims.py SweepExpired**
+
+The above will change the working directory to the MIMS directory and
+execute the MIMS command to scan the membership database for accounts
+that should be removed, create a batch job in the job queue.  You can
+examime the batch file by jumping down to the "job" sub-directory.
 
 ### Files ###
 
@@ -208,6 +227,9 @@ These files are located in the **MIMS** sub-directory
  * *importGroups* - Google Workspace groups and members importer.
   * *importGroups.conf* - Configuration file.
  * *importercreds* - MongoDB credentials used by the importers.
+ * *mims.py* - Member management command.
+ * *mims_conf.py* - MIMS configuration file
+ * *credentials.py* - MongoDB user credentials for mims.py.
  
 **Security Note:** The *importcreds* file should only be readable by
 the MIMS user account.
