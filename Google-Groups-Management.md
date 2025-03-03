@@ -58,25 +58,36 @@ frequency by run *2doAllGroup* as *cron* job.
 
 #### Unit Groups ####
 
+Unit groups are managed by a subscription model. The following group
+types are predefined: Seniors, Cadets, Parents, Aircrew and Pilots.
+More groups can be added by defining a new unit group class.  Units
+may subscribe to any, all or no groups. Subscriptions to groups must
+be added to the *UniSubscriptions.conf* configuration file in the
+appropriate array (See: UnitSubscriptions.conf for details).
+
 Similarlly to the top-level (wing) groups sub-unit groups for Seniors,
-Cadets and Parents are also managed in the same way.  The difference
-si that the unit groups are handled as subscriptions for each
-individual unit. That is each unit may subscribe to having any
-combination of groups managed.  The MongoDB JavaScript files that
-encapusulate the unit groups are contained in the libary *./lib*
-sub-directory *./lib/Units* where their classes reside.  As with the
-top-level groups there are convenience shell scripts to load and
-execute the group management update functions. The shell scripts
+Cadets and Parents, etc. are also managed in a similar way.  The
+difference, as noted above, is that the unit groups are handled by
+subscription. That is each unit may subscribe to any combination of
+group types managed.  The MongoDB JavaScript files that encapusulate
+each unit group type and are contained in the libary *./lib*
+sub-directory *./lib/Units* where the group type classes reside,
+e.g. Seniors.  As with the Wing top-level groups there are convenience
+shell scripts perform the update functions. The shell scripts
 *2doAllUnitGroups* and *2updateUnitGroup* are responsible for invoking
 the updates.  The script *2updateUnitGroup* updates all of the unit
-groups for the specfied group, e.g. Seniors.  The script takes the
+groups for the specfied group type, e.g. Seniors.  The script takes the
 given group class, examines the subscriptions for that group class and
 creates jobs to update the group for each subscriber unit. The script
 *2doAllUnitGroups* looks into the *./lib/Units* directory for the
 group classes that are to be managed and then calls *2updateUnitGroup*
-with each group class, *2updateUnitGroup*  then examines the
+with each group class, *2updateUnitGroup* then examines the
 subscription list for the specfied group class and creates update jobs
 for each subscribing unit.
+
+Updating all the unit groups is triggered by a single *cron* job that calls
+the *2doAllUnitGroups*.  Once invoked this script will create a set of
+jobs to update each group that each unit has subscribed to.
 
 ***
 
@@ -86,12 +97,19 @@ The scripts and files for groups are in the *./Group* subdirectory of
 the main.
 
  * *./Group* - Group manager top-level
- * *2doAllGroups* - Calls *2updateGroup* to manage each top-level
-   group.
- * *2updateGroup* - Updates a single top-level group.
+ * *2doAllGroups* - Update all Wing top-level groups .
+ * *2updateGroup* - Updates a single Wing top-level group.
+ * *UnitSubscriptions.conf* - List units and the groups they
+   subscribe to, e.g. Seniors, Cadets, Parents...
  * *2doAllUnitGroups* - Calls *2updateUnitGroup* to update particular
    class of unit level groups.
  * *2updateUnitGroup* - Creates jobs to update a group class for all
    subscribing units.
  * *./Group/lib* - Location of the top-level group Javascript programs.
- * *./Group/lib/Units* - Location of unit Javascript programs groups.
+ * *./Group/lib/Units* - Location of unit Javascript group classes.
+ * *./Group/lib/Wing* - Location of Wing Javascript group classes.
+
+### Note ###
+The scripts *2updateGroup* and *2updateUnitGroup* can also be used as
+utility functions should it be necessary to generate or re-generate a
+group type quickly.
